@@ -32,7 +32,7 @@ ollama pull nomic-embed-text
 
 1. Clone this repository (or download the files):
 ```bash
-git clone https://github.com/YourUsername/Personal-PDF-Chatbot.git
+git clone https://github.com/nyxiylll/Personal-PDF-Chatbot.git
 cd "Personal PDF Chatbot"
 ```
 
